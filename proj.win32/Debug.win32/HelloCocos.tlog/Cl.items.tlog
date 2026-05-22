@@ -1,0 +1,11 @@
+E:\test\card\Pj\HelloCocos\Classes\AppDelegate.cpp;E:\test\card\Pj\HelloCocos\proj.win32\Debug.win32\AppDelegate.obj
+E:\test\card\Pj\HelloCocos\Classes\Deck.cpp;E:\test\card\Pj\HelloCocos\proj.win32\Debug.win32\Deck.obj
+E:\test\card\Pj\HelloCocos\Classes\Scenes\GameScene.cpp;E:\test\card\Pj\HelloCocos\proj.win32\Debug.win32\GameScene.obj
+E:\test\card\Pj\HelloCocos\Classes\View\CardSprite.cpp;E:\test\card\Pj\HelloCocos\proj.win32\Debug.win32\CardSprite.obj
+E:\test\card\Pj\HelloCocos\Classes\View\DeckView.cpp;E:\test\card\Pj\HelloCocos\proj.win32\Debug.win32\DeckView.obj
+E:\test\card\Pj\HelloCocos\Classes\Logic\BoardLogic.cpp;E:\test\card\Pj\HelloCocos\proj.win32\Debug.win32\BoardLogic.obj
+E:\test\card\Pj\HelloCocos\Classes\Logic\PileManager.cpp;E:\test\card\Pj\HelloCocos\proj.win32\Debug.win32\PileManager.obj
+E:\test\card\Pj\HelloCocos\Classes\Logic\UndoManager.cpp;E:\test\card\Pj\HelloCocos\proj.win32\Debug.win32\UndoManager.obj
+E:\test\card\Pj\HelloCocos\Classes\Commands\MatchCommand.cpp;E:\test\card\Pj\HelloCocos\proj.win32\Debug.win32\MatchCommand.obj
+E:\test\card\Pj\HelloCocos\Classes\Commands\DrawCommand.cpp;E:\test\card\Pj\HelloCocos\proj.win32\Debug.win32\DrawCommand.obj
+E:\test\card\Pj\HelloCocos\proj.win32\main.cpp;E:\test\card\Pj\HelloCocos\proj.win32\Debug.win32\main.obj
